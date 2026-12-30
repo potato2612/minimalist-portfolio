@@ -3,7 +3,7 @@
 使用 Vibe Coding 方式构建的极简个人作品集单页。
 
 ## 在线体验
-- 网站：https://minimalist-portfolio-sds1.bolt.host
+- 网站：https://minimalist-portfolio-sdsl.bolt.host
 - GitHub：https://github.com/potato2612
 
 ## 工具链
