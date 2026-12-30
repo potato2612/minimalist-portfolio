@@ -3,9 +3,8 @@ import { Code2, ExternalLink, Github, Sparkles } from 'lucide-react';
 const projects = [
   {
     title: '寒假学习打卡网页',
-    description:
-      '一个帮助自己坚持寒假学习的打卡小工具，记录每天的学习内容，用连续打卡激励自己不断进步。',
-    link: '#',
+    description: '纯前端学习打卡工具，支持本地保存、连续打卡统计和记录管理。',
+    link: 'https://winter-break-study-t-6k7h.bolt.host',
   },
 ];
 
