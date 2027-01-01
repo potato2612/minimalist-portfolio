@@ -6,6 +6,11 @@ const projects = [
     description: '纯前端学习打卡工具，支持本地保存、连续打卡统计和记录管理。',
     link: 'https://winter-break-study-t-6k7h.bolt.host',
   },
+  {
+    title: '每日学习复盘助手',
+    description: '接入 DeepSeek / OpenAI 兼容 API 的纯前端学习复盘工具，支持本地保存历史记录。',
+    link: 'https://daily-study-review-a-h6h2.bolt.host',
+  },
 ];
 
 function App() {
@@ -49,6 +54,8 @@ function App() {
                 </p>
                 <a
                   href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="mt-6 inline-flex items-center gap-1.5 rounded-lg border border-neutral-700 px-4 py-2 text-sm text-neutral-200 transition-colors duration-200 hover:border-emerald-500/50 hover:text-emerald-400"
                 >
                   查看项目
